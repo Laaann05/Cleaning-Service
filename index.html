@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SparkleClean - Jasa Cleaning Service Profesional & Terpercaya</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-slate-700 font-sans antialiased">
+
+    <!-- 1. NAVBAR (Clean & Transparent dengan Border Halus) -->
+    <nav class="fixed top-0 w-full bg-white/90 backdrop-blur-md z-50 border-b border-sky-100">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center relative">
+            <a href="#home" class="flex items-center gap-2 text-2xl font-black tracking-tight text-sky-600">
+                <span class="text-cyan-400">✨</span>Sparkle<span class="text-slate-800 font-light">Clean</span>
+            </a>
+            
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-8 font-semibold text-sm tracking-wide text-slate-600">
+                <a href="#home" class="text-sky-600 hover:text-sky-700 transition">Home</a>
+                <a href="#about" class="hover:text-sky-600 transition">Tentang Kami</a>
+                <a href="#services" class="hover:text-sky-600 transition">Layanan</a>
+                <a href="#pricing" class="hover:text-sky-600 transition">Daftar Harga</a>
+                <a href="#testimonials" class="hover:text-sky-600 transition">Testimoni</a>
+                <a href="#contact" class="hover:text-sky-600 transition">Hubungi Kami</a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-btn" class="md:hidden text-sky-600 focus:outline-none z-50">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+
+            <!-- Mobile Dropdown Menu -->
+            <div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-white border-b border-sky-100 flex flex-col p-6 space-y-4 font-semibold text-slate-600 shadow-xl">
+                <a href="#home" class="mobile-link hover:text-sky-600 transition">Home</a>
+                <a href="#about" class="mobile-link hover:text-sky-600 transition">Tentang Kami</a>
+                <a href="#services" class="mobile-link hover:text-sky-600 transition">Layanan</a>
+                <a href="#pricing" class="mobile-link hover:text-sky-600 transition">Daftar Harga</a>
+                <a href="#testimonials" class="mobile-link hover:text-sky-600 transition">Testimoni</a>
+                <a href="#contact" class="mobile-link hover:text-sky-600 transition">Hubungi Kami</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. HERO SECTION (Layout Cerah, Ramah, & Menyegarkan) -->
+    <section id="home" class="relative min-h-screen flex items-center pt-24 bg-gradient-to-tr from-sky-100/70 via-white to-cyan-50/50 overflow-hidden">
+        <div class="max-w-7xl w-full mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            
+            <!-- Teks Utama (Kiri) -->
+            <div class="space-y-6 text-center md:text-left z-10">
+                <div class="inline-flex items-center gap-2 bg-sky-100 text-sky-800 text-xs font-bold px-3 py-1.5 rounded-full">
+                    <span>🧼</span> Rumah Bersih, Pikiran Jernih, Hidup Sehat
+                </div>
+                <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold text-slate-900 tracking-tight leading-tight">
+                    Kembalikan <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-500 to-cyan-500">Kilau Bersih</span> Rumah & Kantor Anda
+                </h1>
+                <p class="text-slate-600 text-base sm:text-lg max-w-xl mx-auto md:mx-0">
+                    Biar kami yang menangani noda, debu, dan kotoran. Nikmati ruangan yang higienis, wangi, dan rapi tanpa perlu menguras tenaga Anda.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center md:justify-start gap-4 pt-2">
+                    <a href="https://wa.me/6281234567890?text=Halo%20SparkleClean,%20saya%20ingin%20booking%20jasa%20cleaning" target="_blank" class="bg-gradient-to-r from-sky-500 to-cyan-500 hover:from-sky-600 hover:to-cyan-600 text-white font-bold px-8 py-4 rounded-full shadow-lg shadow-sky-500/20 transition duration-300 text-center text-sm tracking-wide">
+                        Pesan Sekarang (WA)
+                    </a>
+                    <a href="#services" class="bg-white hover:bg-slate-50 border border-slate-200 text-slate-700 font-bold px-8 py-4 rounded-full transition duration-300 text-center text-sm tracking-wide shadow-sm">
+                        Lihat Layanan
+                    </a>
+                </div>
+            </div>
+
+            <!-- Visual Interaktif (Kanan) -->
+            <div class="relative flex justify-center">
+                <!-- Aksen Gelembung Air / Efek Kilau -->
+                <div class="absolute -top-10 -right-10 w-40 h-40 bg-cyan-200/40 rounded-full blur-2xl -z-10"></div>
+                <div class="absolute -bottom-10 -left-10 w-52 h-52 bg-sky-200/40 rounded-full blur-3xl -z-10"></div>
+                
+                <!-- Gambar Utama Bertema Bersih-Bersih -->
+                <div class="relative rounded-3xl overflow-hidden shadow-2xl max-w-md border-4 border-white transform md:rotate-2 hover:rotate-0 transition duration-500">
+                    <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&q=80&w=800" alt="Professional Cleaning Service" class="w-full h-auto object-cover">
+                </div>
+                
+                <!-- Floating Info Badge -->
+                <div class="absolute top-10 -left-6 bg-white/95 backdrop-blur p-4 rounded-2xl shadow-xl border border-sky-100 flex items-center gap-3">
+                    <div class="w-10 h-10 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center font-bold">✓</div>
+                    <div>
+                        <p class="text-xs font-bold text-slate-900">Eco-Friendly Chemical</p>
+                        <p class="text-[10px] text-slate-500">Aman untuk anak & hewan</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 3. ABOUT SECTION (Nilai Tambah & Trust) -->
+    <section id="about" class="py-24 max-w-7xl mx-auto px-6">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6">
+                <span class="text-sky-600 font-bold tracking-widest text-xs uppercase">Mengapa Kami?</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Lebih dari Sekadar Menyapu dan Mengepel</h2>
+                <p class="text-slate-600 leading-relaxed">
+                    Kami memahami bahwa kebersihan rumah berdampak langsung pada kesehatan keluarga Anda. Oleh karena itu, SparkleClean tidak hanya membersihkan permukaan yang terlihat, tetapi juga membasmi kuman dan bakteri di sudut-sudut tersembunyi.
+                </p>
+                
+                <!-- Keunggulan dengan Grid Kecil -->
+                <div class="grid sm:grid-cols-2 gap-6 pt-2">
+                    <div class="flex gap-3">
+                        <span class="text-2xl shrink-0">🤝</span>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-sm sm:text-base">Tim Terlatih & Terpercaya</h4>
+                            <p class="text-xs text-slate-500 mt-1">Seluruh staf kami telah melewati seleksi ketat dan pelatihan profesional.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-2xl shrink-0">🛡️</span>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-sm sm:text-base">Garansi Bersih Ulang</h4>
+                            <p class="text-xs text-slate-500 mt-1">Kurang puas dengan hasilnya? Kami bersihkan kembali gratis dalam 24 jam.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-2xl shrink-0">🧴</span>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-sm sm:text-base">Alat & Cairan Premium</h4>
+                            <p class="text-xs text-slate-500 mt-1">Menggunakan teknologi vacuum sedot tungau dan desinfektan standar rumah sakit.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-2xl shrink-0">📅</span>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-sm sm:text-base">Jadwal Sangat Fleksibel</h4>
+                            <p class="text-xs text-slate-500 mt-1">Pilih waktu kapan saja, baik pagi hari, akhir pekan, ataupun hari libur nasional.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="relative order-first md:order-last">
+                <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=80&w=800" alt="Clean Bathroom" class="rounded-3xl shadow-xl object-cover w-full h-[300px] sm:h-[400px]">
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. SERVICES SECTION (Grid Kartu Minimalis Modern) -->
+    <section id="services" class="py-24 bg-sky-50/50 border-y border-sky-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-xl mx-auto mb-16 space-y-2">
+                <span class="text-sky-600 font-bold tracking-widest text-xs uppercase">Layanan Kami</span>
+                <h2 class="text-3xl font-extrabold tracking-tight text-slate-900">Solusi Kebersihan Menyeluruh</h2>
+                <p class="text-slate-500 text-sm sm:text-base">Pilih jenis layanan kebersihan yang paling sesuai dengan kondisi properti Anda saat ini.</p>
+            </div>
+            
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Service 1 -->
+                <div class="bg-white p-6 rounded-2xl border border-sky-100 hover:border-sky-400 shadow-sm transition group">
+                    <div class="w-12 h-12 bg-sky-100 text-sky-600 rounded-xl flex items-center justify-center mb-6 text-xl">🏠</div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Home Cleaning</h3>
+                    <p class="text-slate-500 text-xs leading-relaxed">Pembersihan harian rumah tinggal meliputi menyapu, mengepel, merapikan tempat tidur, dan membersihkan debu interior.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="bg-white p-6 rounded-2xl border border-sky-100 hover:border-sky-400 shadow-sm transition group">
+                    <div class="w-12 h-12 bg-cyan-100 text-cyan-600 rounded-xl flex items-center justify-center mb-6 text-xl">🏢</div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Office Cleaning</h3>
+                    <p class="text-slate-500 text-xs leading-relaxed">Menjaga kebersihan area kerja kantor, ruang rapat, koridor, dan meja staf demi meningkatkan produktivitas tim.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="bg-white p-6 rounded-2xl border border-sky-100 hover:border-sky-400 shadow-sm transition group">
+                    <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center mb-6 text-xl">🏗️</div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Deep/Post-Construction</h3>
+                    <p class="text-slate-500 text-xs leading-relaxed">Pembersihan total skala besar pasca-renovasi, pindah rumah, atau pesta untuk menghilangkan sisa cat, semen, dan debu tebal.</p>
+                </div>
+                <!-- Service 4 -->
+                <div class="bg-white p-6 rounded-2xl border border-sky-100 hover:border-sky-400 shadow-sm transition group">
+                    <div class="w-12 h-12 bg-purple-100 text-purple-600 rounded-xl flex items-center justify-center mb-6 text-xl">🛏️</div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Hydro-Vacuum Sofa & Kasur</h3>
+                    <p class="text-slate-500 text-xs leading-relaxed">Disedot menggunakan mesin hydro-vacuum khusus untuk membasmi tungau, debu, dan alergen penyebab gatal-gatal.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. PRICING SECTION (Tabel Harga Flat Ringkas) -->
+    <section id="pricing" class="py-24 max-w-7xl mx-auto px-6">
+        <div class="text-center max-w-xl mx-auto mb-16 space-y-2">
+            <span class="text-sky-600 font-bold tracking-widest text-xs uppercase">Harga Paket</span>
+            <h2 class="text-3xl font-extrabold tracking-tight text-slate-900">Tarif Hemat & Transparan</h2>
+            <p class="text-slate-500 text-sm">Tanpa biaya tambahan tersembunyi. Semua tarif sudah termasuk alat dan cairan pembersih standar.</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8 items-stretch max-w-5xl mx-auto">
+            <!-- Paket 1 -->
+            <div class="bg-white p-8 rounded-2xl border border-slate-200 flex flex-col justify-between shadow-sm">
+                <div class="space-y-4">
+                    <h3 class="text-base font-bold text-slate-800">Paket Regular (Per Jam)</h3>
+                    <p class="text-slate-400 text-xs">Cocok untuk pemeliharaan rutin rumah kecil atau apartemen studio.</p>
+                    <div class="text-3xl font-black text-sky-600">Rp 50.000 <span class="text-xs text-slate-400 font-normal">/ Jam</span></div>
+                    <ul class="space-y-2 text-slate-600 text-xs border-t border-slate-100 pt-4">
+                        <li>• Minimal pemesanan 2 jam</li>
+                        <li>• Pembersihan kamar, toilet, & ruang tamu</li>
+                        <li>• 1 Orang Cleaner Profesional</li>
+                        <li>• Membawa chemical standar</li>
+                    </ul>
+                </div>
+                <a href="#contact" class="mt-8 block text-center w-full border border-sky-200 hover:border-sky-500 text-sky-600 font-bold rounded-full py-3 text-xs transition">Pesan Paket</a>
+            </div>
+
+            <!-- Paket 2 (Highlight) -->
+            <div class="bg-white p-8 rounded-2xl border-2 border-sky-500 flex flex-col justify-between shadow-xl relative transform md:-translate-y-2">
+                <span class="absolute top-0 right-6 -translate-y-1/2 bg-sky-500 text-white font-bold px-3 py-1 rounded-full text-[10px] uppercase tracking-wider">Paling Sering Dipilih</span>
+                <div class="space-y-4">
+                    <h3 class="text-base font-bold text-slate-800">Deep Cleaning Rumah</h3>
+                    <p class="text-slate-400 text-xs">Pembersihan menyeluruh kerak kamar mandi, kaca, ketiak dapur, dan lantai.</p>
+                    <div class="text-3xl font-black text-sky-600">Rp 15.000 <span class="text-xs text-slate-400 font-normal">/ m²</span></div>
+                    <ul class="space-y-2 text-slate-600 text-xs border-t border-slate-100 pt-4">
+                        <li>• Pembersihan kerak air & noda membandel</li>
+                        <li>• Menggunakan mesin polisher lantai</li>
+                        <li>• Tim supervisor + 2-3 Cleaner</li>
+                        <li>• Garansi kebersihan 100%</li>
+                    </ul>
+                </div>
+                <a href="#contact" class="mt-8 block text-center w-full bg-gradient-to-r from-sky-500 to-cyan-500 text-white font-bold rounded-full py-3 text-xs shadow-md transition hover:opacity-90">Pesan Paket</a>
+            </div>
+
+            <!-- Paket 3 -->
+            <div class="bg-white p-8 rounded-2xl border border-slate-200 flex flex-col justify-between shadow-sm">
+                <div class="space-y-4">
+                    <h3 class="text-base font-bold text-slate-800">Paket Vakum Tungau</h3>
+                    <p class="text-slate-400 text-xs">Khusus menyedot tuntas tungau debu kasur, sofa, gorden, dan karpet.</p>
+                    <div class="text-3xl font-black text-sky-600">Rp 250.000 <span class="text-xs text-slate-400 font-normal">/ Kedatangan</span></div>
+                    <ul class="space-y-2 text-slate-600 text-xs border-t border-slate-100 pt-4">
+                        <li>• Sedot untuk 2 Kasur + 1 Sofa Panjang</li>
+                        <li>• Mesin Hydro-Vacuum daya sedot tinggi</li>
+                        <li>• Spray anti-bakteri pembunuh kuman</li>
+                        <li>• Proses pengerjaan cepat & kering</li>
+                    </ul>
+                </div>
+                <a href="#contact" class="mt-8 block text-center w-full border border-sky-200 hover:border-sky-500 text-sky-600 font-bold rounded-full py-3 text-xs transition">Pesan Paket</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. TESTIMONIALS SECTION (Ulasan Pelanggan) -->
+    <section id="testimonials" class="py-24 bg-sky-50/50 border-t border-sky-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 text-center mb-12">Apa Kata Pelanggan Kami?</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <!-- Testi 1 -->
+                <div class="bg-white p-6 rounded-2xl border border-sky-100 shadow-sm flex flex-col justify-between">
+                    <p class="text-slate-600 italic text-sm">"Sangat terbantu panggil SparkleClean sehabis renovasi ruko. Debu semen tebal dan bekas cat di lantai semuanya kinclong disikat sama timnya. Kerjanya cepet dan ramah!"</p>
+                    <div class="flex items-center gap-3 mt-4">
+                        <div class="w-9 h-9 bg-sky-200 text-sky-700 font-bold rounded-full flex items-center justify-center text-xs">B</div>
+                        <div>
+                            <h4 class="text-slate-900 font-bold text-xs">Bu Sarah - Ibu Rumah Tangga</h4>
+                            <p class="text-[10px] text-slate-400">Jakarta Selatan</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testi 2 -->
+                <div class="bg-white p-6 rounded-2xl border border-sky-100 shadow-sm flex flex-col justify-between">
+                    <p class="text-slate-600 italic text-sm">"Kami pakai jasa bulanan untuk kantor startup kami. Hasil kerjanya konsisten, meja kerja wangi dan kaca selalu jernih. Rekomendasi buat operasional b2b!"</p>
+                    <div class="flex items-center gap-3 mt-4">
+                        <div class="w-9 h-9 bg-cyan-200 text-cyan-700 font-bold rounded-full flex items-center justify-center text-xs">P</div>
+                        <div>
+                            <h4 class="text-slate-900 font-bold text-xs">Pak Kevin - Operasional Manager</h4>
+                            <p class="text-[10px] text-slate-400">Tangerang</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. CONTACT SECTION & FOOTER -->
+    <section id="contact" class="py-24 max-w-md mx-auto px-6 text-center">
+        <h2 class="text-3xl font-extrabold text-slate-900 mb-3">Siap Menikmati Ruangan Bersih?</h2>
+        <p class="text-slate-500 text-sm mb-8">Amankan jadwal kunjungan tim kebersihan kami sebelum slot penuh minggu ini. Konsultasikan luas area Anda via WhatsApp.</p>
+        
+        <div class="bg-white p-6 rounded-3xl border border-sky-100 shadow-xl">
+            <a href="https://wa.me/6281234567890?text=Halo%20SparkleClean,%20saya%20tertarik%20tanya%20paket%20cleaning" target="_blank" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-4 px-6 rounded-2xl flex items-center justify-center gap-3 transition tracking-wide text-sm">
+                <!-- SVG Icon WhatsApp -->
+                <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.717-1.456L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.963C16.528 1.981 14.062.96 11.435.96c-5.44 0-9.866 4.372-9.87 9.802 0 1.686.447 3.326 1.298 4.795l-.986 3.603 3.71-.958zm13.367-7.234c-.1-.166-.367-.265-.767-.465s-2.367-1.165-2.734-1.3c-.366-.134-.633-.2-.9.2-.267.4-.1.134-1.034 1.2-.1.115-.2.133-.6.067-.4-.2-1.683-.618-3.207-1.974-1.184-1.053-1.984-2.355-2.217-2.755-.233-.4-.025-.615.175-.813.18-.179.4-.467.6-.7.2-.233.267-.4.4-.667.133-.267.067-.5-.033-.7-.1-.2-.9-2.166-1.234-2.966-.325-.783-.65-2.16-.767-2.183-.115-.023-.4-.023-.6-.023-.2 0-.533.075-.817.383-.283.308-1.083 1.058-1.083 2.583 0 1.525 1.117 3 1.266 3.2.15.2 2.2 3.359 5.325 4.71.744.321 1.324.512 1.777.656.748.238 1.43.204 1.968.124.6-.09 1.834-.75 2.09-1.475.257-.725.257-1.35.18-1.475-.078-.125-.284-.2-.684-.4z"/></svg>
+                Hubungi via WhatsApp
+            </a>
+            <p class="text-slate-400 text-[10px] mt-3">Layanan Cepat Tanggap Operasional Kantor</p>
+        </div>
+    </section>
+
+    <!-- 8. FOOTER -->
+    <footer class="bg-slate-900 text-slate-500 text-xs py-8 text-center border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <p>© 2026 SparkleClean Indonesia. Hak Cipta Dilindungi.</p>
+            <div class="flex gap-4">
+                <a href="#about" class="hover:text-sky-400 transition">Tentang</a>
+                <a href="#services" class="hover:text-sky-400 transition">Layanan</a>
+                <a href="#pricing" class="hover:text-sky-400 transition">Harga</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERAKSI JAVASCRIPT MOBILE MENU -->
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            if (mobileMenu.classList.contains('hidden')) {
+                menuIcon.setAttribute('d', 'M4 6h16M4 12h16M4 18h16');
+            } else {
+                menuIcon.setAttribute('d', 'M6 18L18 6M6 6l12 12');
+            }
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuIcon.setAttribute('d', 'M4 6h16M4 12h16M4 18h16');
+            });
+        });
+    </script>
+</body>
+</html>
